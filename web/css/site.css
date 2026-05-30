@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at 50% -20%, #1e293b 0%, #0f172a 45%, #020617 100%) !important;
+    color: #94a3b8;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(2, 6, 23, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Footer Moderno */
+.footer {
+    background: #020617 !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #22d3ee;
+}
+
+.status-pill {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    display: inline-block;
+}
+
+.status-dot {
+    height: 8px;
+    width: 8px;
+    background-color: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+/* Estilos de las Cards e Index */
+.hero-badge {
+    background: rgba(34, 211, 238, 0.1);
+    color: #22d3ee;
+    border: 1px solid rgba(34, 211, 238, 0.2);
+}
+
+.text-cyan-glow {
+    color: #22d3ee;
+    text-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+}
+
+.feature-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+/* Asegura que el texto dentro de las cards sea legible */
+.feature-card p {
+    color: #cbd5e1 !important; /* Un gris azulado muy claro */
+    line-height: 1.6;
+}
+
+.feature-card h5 {
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+/* Estilo para los iconos que faltaban en tu código */
+.icon-wrapper {
+    width: 45px;
+    height: 45px;
+    background: rgba(34, 211, 238, 0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    border: 1px solid rgba(34, 211, 238, 0.2);
+}
+
+/* Efecto Hover para resaltar la card completa */
+.feature-card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(34, 211, 238, 0.4);
+}
+
+body {
+    background: radial-gradient(circle at center, #141e30 0%, #0b0f19 100%) !important;
+    color: #ffffff;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Reemplaza tu bloque actual de #header .navbar por este: */
+#header .navbar {
+    background: rgba(11, 15, 25, 0.75) !important; /* Un tono oscuro exacto al fondo con opacidad */
+    backdrop-filter: blur(12px) !important;       /* El desenfoque ahora trabajará sobre una base oscura */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important; /* Una sutil línea divisoria premium */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);   /* Sombra oscura para aislar el navbar del fondo */
+}
+
+.footer {
+    background-color: #060911 !important;
+    border-top: 1px solid #141e30;
+}
+
+/* Contenedor principal estilo SecureConnect */
+.bg-card-dark {
+    background-color: rgba(22, 28, 38, 0.65) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.border-secondary-custom {
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.text-light-custom {
+    color: #a3b1cc !important;
+}
+
+/* Inputs de Texto Personalizados */
+.form-control-custom {
+    background-color: rgba(13, 17, 24, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px !important;
+    padding: 0.6rem 0.75rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control-custom:focus {
+    border-color: #00b4d8 !important;
+    box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.15) !important;
+    background-color: rgba(13, 17, 24, 0.9) !important;
+}
+
+/* Listas Desplegables (Selects) */
+.form-select-custom {
+    background-color: rgba(13, 17, 24, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px !important;
+    padding: 0.6rem 0.75rem;
+}
+
+.form-select-custom:focus {
+    border-color: #00b4d8 !important;
+    box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.15) !important;
+    background-color: rgba(13, 17, 24, 0.9) !important;
+}
+
+.form-select-custom option {
+    background-color: #111622 !important; /* Evita el fondo blanco en los desplegables */
+    color: #ffffff;
+}
+
+/* Botón con Degradado Tecnológico */
+.btn-submit-gradient {
+    background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%) !important;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-submit-gradient:hover {
+    opacity: 0.95;
+    color: #ffffff !important;
+}
+
+.btn-submit-gradient:active {
+    transform: scale(0.98);
+}
+
+/* Indicador de Cifrado */
+.text-emerald {
+    color: #10b981 !important;
+}
+.dot-emerald {
+    height: 8px;
+    width: 8px;
+    background-color: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+}
